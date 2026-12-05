@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101010">
+
+    <title>Bao Do | Personal Links</title>
+
+    <meta name="description"
+          content="Welcome to my world. Connect with Bao Do.">
+
+    <style>
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --background: #101010;
+            --surface: #1b1b1b;
+            --border: #303030;
+            --text: #ffffff;
+            --muted: #858585;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont,
+                         "Segoe UI", sans-serif;
+            background: var(--background);
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 20px;
+        }
+
+        /* MAIN CONTAINER */
+        .container {
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+            animation: fadeIn 0.8s ease;
+        }
+
+        /* AVATAR */
+        .avatar {
+            width: 105px;
+            height: 105px;
+            border-radius: 50%;
+            border: 1px solid #444;
+            background: #202020;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            font-size: 30px;
+            font-weight: 500;
+            letter-spacing: 2px;
+        }
+
+        /* PROFILE */
+        .name {
+            font-size: 30px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            color: var(--muted);
+            font-size: 12px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 38px;
+        }
+
+        /* LINKS */
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 13px;
+        }
+
+        .link {
+            width: 100%;
+            min-height: 57px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            color: var(--text);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: inherit;
+        }
+
+        .link:hover {
+            background: #272727;
+            border-color: #777;
+            transform: translateY(-3px);
+        }
+
+        .link:active {
+            transform: scale(0.98);
+        }
+
+        /* BANK */
+        .bank {
+            margin-top: 7px;
+            background: #ffffff;
+            color: #111111;
+            border-color: #ffffff;
+        }
+
+        .bank:hover {
+            background: #dddddd;
+            border-color: #dddddd;
+        }
+
+        .bank small {
+            margin-left: 8px;
+            font-size: 10px;
+            opacity: 0.6;
+        }
+
+        /* FOOTER */
+        .footer {
+            margin-top: 40px;
+            color: #555;
+            font-size: 10px;
+            letter-spacing: 2px;
+            line-height: 1.8;
+        }
+
+        /* TOAST */
+        .toast {
+            position: fixed;
+            left: 50%;
+            bottom: 35px;
+            transform: translate(-50%, 20px);
+            background: #fff;
+            color: #111;
+            padding: 13px 22px;
+            border-radius: 30px;
+            font-size: 13px;
+            opacity: 0;
+            pointer-events: none;
+            transition: 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translate(-50%, 0);
+        }
+
+        /* ANIMATION */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* MOBILE */
+        @media (max-width: 480px) {
+            body {
+                padding: 25px 22px;
+            }
+
+            .name {
+                font-size: 27px;
+            }
+
+            .link {
+                min-height: 55px;
+            }
+        }
+
+        /* ACCESSIBILITY */
+        .link:focus-visible {
+            outline: 2px solid white;
+            outline-offset: 4px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- AVATAR -->
+        <div class="avatar">BD.</div>
+
+        <!-- PROFILE -->
+        <h1 class="name">Bao Do</h1>
+
+        <p class="description">
+            Welcome to my world
+        </p>
+
+        <!-- SOCIAL LINKS -->
+        <div class="links">
+
+            <a class="link"
+               href="https://facebook.com/if.gbaoz"
+               target="_blank"
+               rel="noopener noreferrer">
+                Facebook
+            </a>
+
+            <a class="link"
+               href="https://tiktok.com/@if.gbaoz"
+               target="_blank"
+               rel="noopener noreferrer">
+                TikTok
+            </a>
+
+            <a class="link"
+               href="https://instagram.com/if.gbaoz"
+               target="_blank"
+               rel="noopener noreferrer">
+                Instagram
+            </a>
+
+            <a class="link"
+               href="https://zalo.me/0912166627"
+               target="_blank"
+               rel="noopener noreferrer">
+                Zalo
+            </a>
+
+            <!-- BANK COPY BUTTON -->
+            <button class="link bank"
+                    type="button"
+                    onclick="copyBank()">
+
+                MBV BANK
+                <small id="bankLabel">COPY STK ↗</small>
+
+            </button>
+
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            © 2026 BAO DO
+            <br>
+            ALL RIGHTS RESERVED
+        </footer>
+
+    </main>
+
+    <!-- COPY NOTIFICATION -->
+    <div class="toast" id="toast" role="status"
+         aria-live="polite">
+        Đã sao chép STK thành công!
+    </div>
+
+    <script>
+        // BANK INFORMATION
+        const BANK = {
+            name: "MBV BANK",
+            account: "00290000"
+        };
+
+        // COPY ACCOUNT NUMBER
+        async function copyBank() {
+            try {
+                await navigator.clipboard.writeText(
+                    BANK.account
+                );
+
+                showToast("Đã sao chép STK: " + BANK.account);
+
+            } catch (error) {
+
+                // FALLBACK
+                const input = document.createElement("textarea");
+
+                input.value = BANK.account;
+                input.style.position = "fixed";
+                input.style.left = "-9999px";
+
+                document.body.appendChild(input);
+
+                input.select();
+
+                const success = document.execCommand("copy");
+
+                input.remove();
+
+                if (success) {
+                    showToast(
+                        "Đã sao chép STK: " + BANK.account
+                    );
+                } else {
+                    showToast("Không thể sao chép. Vui lòng thử lại.");
+                }
+            }
+        }
+
+        // TOAST MESSAGE
+        let toastTimer;
+
+        function showToast(message) {
+            const toast = document.getElementById("toast");
+
+            toast.textContent = message;
+            toast.classList.add("show");
+
+            clearTimeout(toastTimer);
+
+            toastTimer = setTimeout(() => {
+                toast.classList.remove("show");
+            }, 2500);
+        }
+    </script>
+
+</body>
+</html>
